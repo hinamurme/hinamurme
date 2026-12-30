@@ -103,15 +103,16 @@ interfaces to secure REST APIs, payment integrations and deployment.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🛒 Grocery E-Commerce Website</h3>
-<p>Responsive online grocery store with a product catalog, cart, wishlist, checkout and order management.</p>
-<p><code>React.js</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code></p>
+<h3>🛒 Grocify Grocery Website</h3>
+<p>Responsive grocery store frontend with category pages, product filters, a mobile menu and a reviews slider.</p>
+<p><code>React.js</code> <code>React Router</code> <code>Tailwind CSS</code> <code>Swiper</code></p>
 <p><a href="https://grocify-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/Grocify"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square" alt="Source" /></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>✅ Employee Task Management System</h3>
 <p>Task assignment and employee management, with role-based access control separating what each type of user can see and do.</p>
-<p><code>React.js</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>RBAC</code></p>
+<p><code>React.js</code> <code>TypeScript</code> <code>Node.js</code> <code>Express.js</code> <code>MySQL</code> <code>RBAC</code></p>
+<p><a href="https://github.com/hinamurme/EmployeeManagemetFrontend-"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square" alt="Source" /></a></p>
 </td>
 </tr>
 <tr>
@@ -127,6 +128,74 @@ interfaces to secure REST APIs, payment integrations and deployment.
 <p><a href="https://hina-murme.vercel.app/"><img src="https://img.shields.io/badge/Try%20it%20on%20my%20portfolio-3B82F6?style=flat-square" alt="Try it on my portfolio" /></a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📝 ParikshaHub</h3>
+<p>Recruitment exam platform covering applications, fees, seat allocation, admit cards, OMR scanning and results. Backend of 9 services with event queues; payment and SMS gateways are simulated.</p>
+<p><code>React.js</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>RabbitMQ</code> <code>Docker</code></p>
+<p><a href="https://parikshahub-sage.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/parikshahub_Frontend"><img src="https://img.shields.io/badge/Frontend%20Source-7C3AED?style=flat-square" alt="Frontend Source" /></a> <a href="https://github.com/hinamurme/parikshahub_Backend"><img src="https://img.shields.io/badge/Backend%20Source-7C3AED?style=flat-square" alt="Backend Source" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📧 MailMind AI</h3>
+<p>Gmail assistant that answers questions from your own emails using RAG, then drafts and sends replies. Runs on a local LLM.</p>
+<p><code>React.js</code> <code>Node.js</code> <code>MongoDB</code> <code>LangChain</code> <code>Ollama</code> <code>ChromaDB</code> <code>Gmail API</code></p>
+<p><a href="https://mailmind-ai-ashen.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/Fronent_EmailAssigement"><img src="https://img.shields.io/badge/Frontend%20Source-7C3AED?style=flat-square" alt="Frontend Source" /></a> <a href="https://github.com/hinamurme/Backend_EmailAssigement"><img src="https://img.shields.io/badge/Backend%20Source-7C3AED?style=flat-square" alt="Backend Source" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📄 DocMind AI</h3>
+<p>Document workspace with a rich text editor, autosave and view-only sharing. A local AI assistant answers questions across documents and shows its sources.</p>
+<p><code>React.js</code> <code>TipTap</code> <code>Node.js</code> <code>MongoDB</code> <code>FastAPI</code> <code>LangChain</code> <code>Ollama</code></p>
+<p><a href="https://github.com/hinamurme/FronentAjaia"><img src="https://img.shields.io/badge/Frontend%20Source-7C3AED?style=flat-square" alt="Frontend Source" /></a> <a href="https://github.com/hinamurme/Ajaia-doc-editor"><img src="https://img.shields.io/badge/Backend%20Source-7C3AED?style=flat-square" alt="Backend Source" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🕸️ GraphCart AI</h3>
+<p>Online store that recommends products from purchases, followed users, brands and categories in a graph database, with a separate admin dashboard.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Node.js</code> <code>Express.js</code> <code>Neo4j</code> <code>TanStack Query</code></p>
+<p><a href="https://graph-cart-ai-web.vercel.app"><img src="https://img.shields.io/badge/Store%20Demo-3B82F6?style=flat-square" alt="Store Demo" /></a> <a href="https://graph-cart-ai-admin.vercel.app"><img src="https://img.shields.io/badge/Admin%20Demo-3B82F6?style=flat-square" alt="Admin Demo" /></a> <a href="https://github.com/hinamurme/GraphCartAI_Web"><img src="https://img.shields.io/badge/Store%20Source-7C3AED?style=flat-square" alt="Store Source" /></a> <a href="https://github.com/hinamurme/GraphCartAI_WebAPI"><img src="https://img.shields.io/badge/API%20Source-7C3AED?style=flat-square" alt="API Source" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>👗 Shopper Fashion Store</h3>
+<p>Fashion store with size selection, a saved cart, checkout screens and order history with cancellation. The payment step is simulated.</p>
+<p><code>React.js</code> <code>Redux Toolkit</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express.js</code></p>
+<p><a href="https://e-comm-five-lac.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/E-comm"><img src="https://img.shields.io/badge/Frontend%20Source-7C3AED?style=flat-square" alt="Frontend Source" /></a> <a href="https://github.com/hinamurme/E-com-API"><img src="https://img.shields.io/badge/API%20Source-7C3AED?style=flat-square" alt="API Source" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🧑‍💼 E-Commerce Admin Panel</h3>
+<p>Protected admin panel for managing products and users, with search, pagination, image upload and JWT login.</p>
+<p><code>React.js</code> <code>Redux Toolkit</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>JWT</code></p>
+<p><a href="https://admin-web-azure.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/AdminWeb"><img src="https://img.shields.io/badge/Frontend%20Source-7C3AED?style=flat-square" alt="Frontend Source" /></a> <a href="https://github.com/hinamurme/AdminAPI"><img src="https://img.shields.io/badge/API%20Source-7C3AED?style=flat-square" alt="API Source" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🍽️ Foodside Restaurant Panel</h3>
+<p>Restaurant management panel with real-time order tracking, revenue analytics and menu management.</p>
+<p><code>React.js</code> <code>Node.js</code> <code>MongoDB</code></p>
+<p><a href="https://restaurant-panel.foodside.co.in"><img src="https://img.shields.io/badge/Website-3B82F6?style=flat-square" alt="Website" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🌐 Portfolio Website</h3>
+<p>Personal portfolio with a blog, contact form, animations and technical SEO.</p>
+<p><code>Next.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code> <code>Gemini API</code> <code>Nodemailer</code></p>
+<p><a href="https://hina-murme.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/Hina-Murme"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square" alt="Source" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 Student Database System</h3>
+<p>Student records app with Django ModelForm, storing and reading data in MySQL.</p>
+<p><code>Python</code> <code>Django</code> <code>MySQL</code> <code>HTML5</code> <code>CSS3</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🍪 Django Cookies and Sessions App</h3>
+<p>Practice project that keeps user data with cookies and sessions and shows the current date and time.</p>
+<p><code>Python</code> <code>Django</code> <code>HTML5</code> <code>CSS3</code></p>
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:3B82F6,50:7C3AED,100:06B6D4&amp;height=2" width="100%" alt="" /></p>
@@ -134,8 +203,8 @@ interfaces to secure REST APIs, payment integrations and deployment.
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=hinamurme&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0D1117&amp;title_color=38BDF8&amp;text_color=C9D1D9&amp;icon_color=A78BFA&amp;border_color=30363D&amp;border_radius=12" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hinamurme&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=38BDF8&amp;text_color=C9D1D9&amp;icon_color=A78BFA&amp;border_color=30363D&amp;border_radius=12" alt="Most used languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hinamurme&amp;theme=tokyonight" alt="GitHub statistics" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hinamurme&amp;theme=tokyonight" alt="Languages by repository" />
 </p>
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=hinamurme&amp;background=0D1117&amp;border=30363D&amp;border_radius=12&amp;ring=7C3AED&amp;fire=22D3EE&amp;currStreakNum=FFFFFF&amp;currStreakLabel=22D3EE&amp;sideNums=38BDF8&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;stroke=30363D" alt="GitHub streak" /></p>
