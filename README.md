@@ -89,6 +89,14 @@ interfaces to secure REST APIs, payment integrations and deployment.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<h3>☁️ CloudVision Dashboard</h3>
+<p>Cloud security dashboard built from JSON, where users add, remove and search widgets by category. Changes stay saved after a refresh.</p>
+<p><code>Next.js</code> <code>React.js</code> <code>Redux Toolkit</code> <code>Tailwind CSS</code> <code>LocalStorage</code></p>
+<p><a href="https://cloud-vision-dashboard.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-3B82F6?style=flat-square" alt="Live Demo" /></a> <a href="https://github.com/hinamurme/CloudVision-Dashboard"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square" alt="Source" /></a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🖥️ Employee Activity &amp; Staff Session Monitoring</h3>
 <p>Tracks working time and staff sessions, with idle detection from keyboard and mouse inactivity, break tracking, and an admin dashboard for daily reports and productivity analytics.</p>
